@@ -1,0 +1,10 @@
+{
+  "form_url": "https://docs.google.com/forms/d/e/YOUR_PUBLISHED_FORM_ID/viewform",
+  "daily_target": 500,
+  "timezone": "America/Los_Angeles",
+  "start_time": "00:00",
+  "end_time": "24:00",
+  "max_lateness_seconds": 120,
+  "state_dir": ".formrunner",
+  "answers": {}
+}
