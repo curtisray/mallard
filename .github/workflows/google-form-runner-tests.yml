@@ -1,11 +1,21 @@
-name: Tests
+name: Google Form Runner tests
 on:
   push:
+    paths:
+      - 'google-form-runner/**'
+      - '.github/workflows/google-form-runner-tests.yml'
   pull_request:
+    paths:
+      - 'google-form-runner/**'
+      - '.github/workflows/google-form-runner-tests.yml'
   workflow_dispatch:
 
 permissions:
   contents: read
+
+defaults:
+  run:
+    working-directory: google-form-runner
 
 jobs:
   tests:
